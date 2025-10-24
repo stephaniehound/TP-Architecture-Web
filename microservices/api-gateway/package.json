@@ -1,0 +1,5 @@
+{
+  "name": "api-gateway",
+  "type": "module",
+  "dependencies": { "express": "^4.18.2", "express-http-proxy": "^1.6.3" }
+}

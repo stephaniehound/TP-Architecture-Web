@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  auth-service:
+    build: ./auth-service
+    ports:
+      - "4001:4001"
+  file-service:
+    build: ./file-service
+    ports:
+      - "4002:4002"
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "8080:8080"

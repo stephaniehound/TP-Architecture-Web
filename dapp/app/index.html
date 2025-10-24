@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>SafeDocs DApp</title></head>
+<body>
+  <h1>SafeDocs - DApp Démo</h1>
+  <button onclick="connect()">Connecter MetaMask</button>
+  <button onclick="addFile()">Ajouter un fichier</button>
+  <pre id="output"></pre>
+  <script>
+    async function connect(){
+      if(!window.ethereum) return alert('MetaMask requis');
+      await ethereum.request({ method: 'eth_requestAccounts' });
+      document.getElementById('output').textContent = 'Connecté à MetaMask.';
+    }
+    async function addFile(){
+      document.getElementById('output').textContent = 'Simulation d’ajout de fichier IPFS dans le smart contract.';
+    }
+  </script>
+</body>
+</html>

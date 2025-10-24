@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>SafeDocs - Client Serveur</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2em; }
+    input, button { padding: 0.5em; margin: 0.5em 0; }
+    pre { background: #f5f5f5; padding: 1em; }
+  </style>
+</head>
+<body>
+  <h1>SafeDocs - Démonstration Client-Serveur</h1>
+  <input type="file" id="fileInput" />
+  <button onclick="uploadFile()">Uploader</button>
+  <pre id="output"></pre>
+
+  <script>
+  async function uploadFile(){
+    const file = document.getElementById('fileInput').files[0];
+    if(!file) return alert('Choisissez un fichier');
+    document.getElementById('output').textContent = 'Fichier "' + file.name + '" simulé comme uploadé vers Supabase.';
+  }
+  </script>
+</body>
+</html>
